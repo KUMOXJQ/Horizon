@@ -20,7 +20,7 @@ $bash = 'C:\Program Files\Git\bin\bash.exe'
 & $bash -lc 'cd /e/Horizon && bash scripts/pages-language-index.sh' *>> $log
 
 git add -f docs/_posts docs/lang-index *>> $log
-git commit -m "Daily digest $stamp" *>> $log
+git commit -m "Daily digest $stamp" -m "Co-Authored-By: Claude Code <noreply@anthropic.com>" *>> $log
 if ($LASTEXITCODE -eq 0) {
     git push origin HEAD:main *>> $log
 }
